@@ -184,7 +184,7 @@ export const experiences: Experience[] = [
     copy:
       "The river side wakes first. Fishing boats push off in the half-light while the island is still the colour of ash and rose.",
     image:
-      "/images/island-sunset-beach.jpg",
+      "/images/beach-sun-horizon.jpg",
   },
   {
     index: "II",
@@ -450,8 +450,8 @@ export const gallery: { src: string; alt: string; place: string; ratio: number; 
     ratio: 0.8,
   },
   {
-    src: "/images/island-sunset-beach.jpg",
-    alt: "Sunset over the Bay of Bengal, fishing boats out on the water",
+    src: "/images/beach-sun-boat.jpg",
+    alt: "The sun low over the bay, a country boat on the water and wet sand gleaming",
     place: "Bay of Bengal",
     ratio: 1.2,
   },
@@ -497,6 +497,18 @@ const camp: Photo[] = [
     src: "/images/camp-night-walk.jpg",
     alt: "The path past the cottage veranda to the thatched hut, fences strung with lights",
     title: "The walk to the hut",
+    group: "Camp",
+  },
+  {
+    src: "/images/camp-canopy-deck.jpg",
+    alt: "Guests at green tables on the bamboo deck under the lit canopy at night",
+    title: "Evenings on the deck",
+    group: "Camp",
+  },
+  {
+    src: "/images/camp-canopy-entrance.jpg",
+    alt: "Lamp-lit brick steps up to the canopy deck, glowing green at night",
+    title: "Steps to the deck",
     group: "Camp",
   },
   {

@@ -21,8 +21,8 @@ const MOMENTS = [
     text: "The river side wakes first. Fishing boats push off in the half-light while the island is still the colour of ash and rose.",
   },
   {
-    src: "/images/island-sunset-beach.jpg",
-    alt: "Sunset over the Bay of Bengal, fishing boats out on the water",
+    src: "/images/beach-sun-boat.jpg",
+    alt: "The sun low over the bay, a country boat on the water and wet sand gleaming",
     title: "The sun going down",
     time: "Evening",
     text: "No buildings in the way, just the bay. Most evenings everyone on the beach simply stops and watches.",
