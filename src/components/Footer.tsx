@@ -126,6 +126,10 @@ export default function Footer() {
             &copy; {year} {site.name}. Proprietor: {site.owner.name}.
           </p>
           <p>
+            Developed by{" "}
+            <span className="font-medium text-ember-300">Sourabh</span>
+          </p>
+          <p>
             {site.location.village}, {site.location.island},{" "}
             {site.location.district}
           </p>
